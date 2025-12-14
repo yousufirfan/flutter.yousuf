@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:kharadi_app/dashborad.dart';
+import 'package:kharadi_app/dashboard.dart';
 
 void main (){
   runApp(MyApp());
